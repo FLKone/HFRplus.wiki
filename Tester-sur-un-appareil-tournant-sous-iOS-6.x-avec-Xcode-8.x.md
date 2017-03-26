@@ -1,8 +1,7 @@
 ## Compatibilité OSX
 
-OSX 10.11.x **El Capitan** :thumbsup:
-
-OSX 10.12 **Sierra** :pray:
+* 10.11.x **El Capitan** :thumbsup:
+* 10.12 **Sierra** :pray:
 
 ***
 

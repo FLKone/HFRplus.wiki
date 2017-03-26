@@ -1,5 +1,3 @@
-# Guides
-
 ### Pour les utilisateurs
 * [Topic HFR](http://forum.hardware.fr/hfr/apple/unique-hfr-dispo-sujet_1711_1.htm)
 

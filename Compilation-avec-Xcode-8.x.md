@@ -1,5 +1,12 @@
 :grey_exclamation: il est impossible de compiler avec une autre version d'Xcode 
 
+## Compatibilité OSX
+
+* 10.11.x **El Capitan** :thumbsup:
+* 10.12 **Sierra** :pray:
+
+***
+
 ## Etapes
 * Quitter Xcode.
 * Télécharger Xcode 7.3.1 https://developer.apple.com/download/more/

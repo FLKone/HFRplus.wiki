@@ -7,7 +7,8 @@
 
 ## Etapes
 * Quitter Xcode.
-* Télécharger Xcode 7.3.1 https://developer.apple.com/download/more/
+* Télécharger Xcode 7.3.1 ici https://developer.apple.com/download/more/
+> Compte dévelopeur **requis** :grey_exclamation: 
 * Renommer le fichier `Xcode.app` téléchargé en `Xcode-7.3.1.app`
 * Aller dans `Xcode-7.3.1.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport/`
 > Menu contextuel > Afficher le contenu du paquet sur `Xcode-7.3.1.app`
